@@ -1,0 +1,11 @@
+{
+  "name": "cynbit-website-improvement",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guided project brief builder for cynbit.in (assessment prototype)",
+  "scripts": {
+    "build": "npm install --prefix client --include=dev && npm run build --prefix client && npm install --prefix server",
+    "start": "npm start --prefix server",
+    "test": "npm test --prefix server"
+  }
+}
